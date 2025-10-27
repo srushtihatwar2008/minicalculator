@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+body{
+    background-color: aqua;
+    text-align: center;
+    font-family: Arial;
+}
+input, button{
+    margin: 6px;
+    padding: 5px;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+      <h1>MINI CALCULATOR</h1>
+      <input type="text" id="first" placeholder="enter first umber">
+      <br><br>
+      <input type="text" id="second" placeholder="enter second number">
+      <br><br> 
+      <button onclick="add()">+</button>
+      <button onclick="sub()">-</button>
+      <button onclick="mul()">*</button>
+      <button onclick="div()">/</button>
+      <button onclick="mod()">%</button>
+      <br><br>
+      <h2>Result :-</h2>
+      <input type="text" id="output" placeholder="Result" readonly> 
+
+    <script>  
+    var c 
+    function add()
+    {
+  let a= Number(document.getElementById("first").value)
+let b=Number(document.getElementById("second").value)
+c=a+b
+document.getElementById("output").value=c
+document.getElementById("output").innerHTML=c
+}
+function sub()
+{
+let a= document.getElementById("first").value
+let b=document.getElementById("second").value
+c=a-b
+document.getElementById("output").value=c
+ document.getElementById("output").innerHTML=c
+}
+function mul()
+{
+ let a= document.getElementById("first").value
+let b=document.getElementById("second").value
+ c=a*b
+document.getElementById("output").value=c
+document.getElementById("output").innerHTML=c
+}
+function div()
+{
+ let a= document.getElementById("first").value
+let b=document.getElementById("second").value
+ c=a/b
+document.getElementById("output").value=c
+document.getElementById("output").innerHTML=c
+}
+ function mod()
+{
+ let a= document.getElementById("first").value
+ let b=document.getElementById("second").value
+  c=a%b 
+document.getElementById("output").value=c
+document.getElementById("output").innerHTML=c
+}
+ </script>
+
+</body>
+</html>
